@@ -75,7 +75,7 @@ jobs:
           else
             echo "enabled=true" >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         if: steps.cfg.outputs.enabled == 'true'
         with:
           python-version: "3.12"
